@@ -4,7 +4,6 @@ import { useTina } from 'tinacms/dist/react'
 import type { PagesBlocks } from '../../.tina/__generated__/types'
 
 // Example Component
-import { Hero } from './Hero'
 
 export const Blocks = (props: any) => {
 	const { data } = useTina({
@@ -14,9 +13,7 @@ export const Blocks = (props: any) => {
 	})
 	return data.pages.blocks?.map((block: PagesBlocks, i: number) => {
 		if (block) {
-			switch (block.__typename) {
-				case 'PagesBlocksHeroBlock':
-					return <Hero {...block} key={i} />
+			switch (block.__typename) sn=""{
 				// case 'PagesBlocksVideo':
 				// 	return <Video {...block} key={i} />
 				//   case 'PagesBlocksWhyChooseUs':

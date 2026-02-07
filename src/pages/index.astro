@@ -1,0 +1,15 @@
+---
+import { client } from '../../.tina/__generated__/client'
+import { Blocks } from '../components/Blocks'
+import BaseLayout from '../layouts/BaseLayout.astro'
+
+const response = await client.queries.pages({relativePath: "home.md"})
+const preloadImage = response.data.pages.preloadImage
+const seo = response.data.pages.seo
+---
+
+<BaseLayout {seo} {preloadImage} >
+
+	<Blocks client:tina {...response} />
+
+</BaseLayout>

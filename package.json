@@ -1,0 +1,28 @@
+{
+	"name": "astro-tina-starter",
+	"type": "module",
+	"version": "1.0.0",
+	"private": true,
+	"scripts": {
+		"dev": "tinacms dev -c \"astro dev\"",
+		"start": "astro dev",
+		"prebuild": "node scripts/replaceAssetPaths.js",
+		"build": "tinacms build --local --skip-cloud-checks && astro build",
+		"preview": "astro preview",
+		"astro": "astro"
+	},
+	"dependencies": {
+		"@astrojs/react": "^3.6.0",
+		"@tinacms/cli": "^1.5.46",
+		"@types/react": "^18.3.3",
+		"@types/react-dom": "^18.3.0",
+		"astro": "^4.10.3",
+		"less": "^4.2.0",
+		"react": "^18.3.1",
+		"react-dom": "^18.3.1",
+		"tinacms": "^1.6.4"
+	},
+	"devDependencies": {
+		"@types/node": "^20.14.6"
+	}
+}
